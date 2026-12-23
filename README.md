@@ -59,8 +59,8 @@ Scores are held in memory and reset when the server restarts.
 ## Installation
 
 ```bash
-git clone <repository-url>
-cd nexora-ai-router
+git clone https://github.com/Satyanderkaushik2004/Nexora.git
+cd Nexora
 
 python -m venv .venv
 
